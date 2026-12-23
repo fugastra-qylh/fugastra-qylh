@@ -1,4 +1,4 @@
-## 🏳️‍⚧️七月流火 | 八月萑苇🏳️‍⚧️
+<h2 style ="align:center;">🏳️‍⚧️七月流火 | 八月萑苇🏳️‍⚧️</h2>
 
 Evie <3 | High School | English/Chinese | she/they
 
