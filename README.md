@@ -8,6 +8,8 @@
     <img src="https://skillicons.dev/icons?i=linux,arch,windows,bash,c,cs,cpp,py,js,html,css,md,vim" />
   </a>
 </p>
+### Introduction
+Haiii. I am Fugastra, a silly high school trans girly aiming for JS4412 (Computer Science & Engineering), currently focusing on the DSE -w-. Games too much to actually write stupid stuff.
 
 ### About me
 - **whoami**: Silly high School trans girly 
