@@ -6,4 +6,4 @@ Evie <3 | High School | English/Chinese
 
 This work is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
 <br><br>
-![cc-by-nc-sa](Cc-by-nc-sa.webp)
+<img src="/Cc-by-nc-sa.webp" width = "800px">
