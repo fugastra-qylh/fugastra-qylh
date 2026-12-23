@@ -14,6 +14,8 @@
 - **Aiming**: Aiming for Computer Science
 - **School**: Dying in physics/chemistry/chinese
 
+---
+
 ### Introduction
 Haiii. I am Fugastra, a silly high school trans girly aiming for JS4412 (Computer Science & Engineering), currently focusing on the DSE -w-. Games too much to actually write stupid stuff. Inspired by Danidev and Brad-Games on Scratch to create simple video games in Unity, though now I've moved to Godot cuz Unity bad :<< 
 
