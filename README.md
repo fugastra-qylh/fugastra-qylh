@@ -6,9 +6,9 @@ Evie <3 | High School | English/Chinese | she/they
 [![My Skills](https://skillicons.dev/icons?i=linux,arch,windows,bash,c,cs,cpp,py,js,html,css,md,vim)](https://skillicons.dev)
 
 ### About me
-**whoami**: Silly high School trans girly 
-**Aiming**: Aiming for Computer Science
-**School**: Dying in physics/chemistry/chinese
+- **whoami**: Silly high School trans girly 
+- **Aiming**: Aiming for Computer Science
+- **School**: Dying in physics/chemistry/chinese
 
 ![Not by AI](/Created-By-a-Human-Not-By-AI-Badge-black.png) ![Not by AI](/Produced-By-Human-Not-By-AI-Badge-white.png) <br>
 This work is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
