@@ -3,7 +3,11 @@
 <div align = "center"> Evie <3 | High School | English/Chinese | she/they </div>
 
 ---
-[![My Skills](https://skillicons.dev/icons?i=linux,arch,windows,bash,c,cs,cpp,py,js,html,css,md,vim)](https://skillicons.dev)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,linux,arch,windows,bash,c,cs,cpp,py,js,html,css,md,vim" />
+  </a>
+</p>
 
 ### About me
 - **whoami**: Silly high School trans girly 
