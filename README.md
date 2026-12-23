@@ -2,4 +2,4 @@
 
 Evie <3 | High School | English/Chinese
 
-She/Them
+![Not by AI](/NBAI_en.png) ![Not by AI](/NBAI_cn.png) ![Not by AI](/NBAI_eo.png)
