@@ -1,6 +1,6 @@
-<h2 style ="align:center;">🏳️‍⚧️七月流火 | 八月萑苇🏳️‍⚧️</h2>
+<h2 align="center">🏳️‍⚧️七月流火 | 八月萑苇🏳️‍⚧️</h2>
 
-Evie <3 | High School | English/Chinese | she/they
+<div align = "center"> Evie <3 | High School | English/Chinese | she/they </div>
 
 ---
 [![My Skills](https://skillicons.dev/icons?i=linux,arch,windows,bash,c,cs,cpp,py,js,html,css,md,vim)](https://skillicons.dev)
