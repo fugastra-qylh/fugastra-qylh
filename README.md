@@ -10,7 +10,7 @@
 </p>
 
 ### Introduction
-Haiii. I am Fugastra, a silly high school trans girly aiming for JS4412 (Computer Science & Engineering), currently focusing on the DSE -w-. Games too much to actually write stupid stuff.
+Haiii. I am Fugastra, a silly high school trans girly aiming for JS4412 (Computer Science & Engineering), currently focusing on the DSE -w-. Games too much to actually write stupid stuff. Inspired by Danidev and Brad-Games on Scratch to create simple video games in Unity, though now I've moved to Godot cuz Unity bad :<< 
 
 ### About me
 - **whoami**: Silly high School trans girly 
