@@ -5,7 +5,7 @@
 ---
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,linux,arch,windows,bash,c,cs,cpp,py,js,html,css,md,vim" />
+    <img src="https://skillicons.dev/icons?i=linux,arch,windows,bash,c,cs,cpp,py,js,html,css,md,vim" />
   </a>
 </p>
 
