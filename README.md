@@ -15,9 +15,5 @@
 - **School**: Dying in physics/chemistry/chinese
 
 <p align="center">
-    <img src="Created-By-a-Human-Not-By-AI-Badge-black.png"/><img src="Produced-By-Human-Not-By-AI-Badge-white.png"/>
+    <img src="Created-By-a-Human-Not-By-AI-Badge-black.png"/><img src="Produced-By-Human-Not-By-AI-Badge-white.png"/><img src="/Cc-by-nc-sa.webp" width = "120px">
 </p>
-<p align="center">
-    <img src="/Cc-by-nc-sa.webp" width = "100px">
-</p><br>
-
