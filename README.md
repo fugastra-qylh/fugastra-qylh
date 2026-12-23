@@ -8,6 +8,7 @@
     <img src="https://skillicons.dev/icons?i=linux,arch,windows,bash,c,cs,cpp,py,js,html,css,md,vim" />
   </a>
 </p>
+
 ### About me
 - **whoami**: Silly high School trans girly 
 - **Aiming**: Aiming for Computer Science
