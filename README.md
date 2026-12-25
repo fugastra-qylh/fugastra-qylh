@@ -22,5 +22,5 @@ Haiii. I am Fugastra, a silly high school trans girly aiming for JS4412 (Compute
 
 
 <p align="center">
-    <img src="Created-By-a-Human-Not-By-AI-Badge-black.png"/><img src="Produced-By-Human-Not-By-AI-Badge-white.png"/><img src="/Cc-by-nc-sa.webp" width = "120px">
+    <img src="Created-By-a-Human-Not-By-AI-Badge-black.png"/><img src="Produced-By-Human-Not-By-AI-Badge-white.png"/>
 </p>
